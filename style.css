@@ -146,10 +146,307 @@ a {
 
 .InspirationCollection {
     height: 731px;
+    display: flex;
+    flex-direction: column;
 }
 
-/* @media (max-width: 1440px) {
-    body{
-        width: 1440px;
-    }
-} */
+.InspirationCollection :nth-child(1) {
+    text-align: center;
+    margin-top: 67px;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.InspirationCollection :nth-child(2) {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.InspirationCollectionImages {
+    width: 1145px;
+    height: 472px;
+    display: flex;
+    justify-content: space-between;
+    margin: auto;
+    margin-top: 50px;
+}
+
+.InspirationCollectionImages :nth-child(1) {
+    width: 355px;
+    height: 434px;
+    background-image: url(images/Collection1.png);
+    margin-top: 38px;
+}
+
+.InspirationCollectionImages :nth-child(2) {
+    width: 355px;
+    height: 434px;
+    background-image: url(images/Collection2.png);
+    margin-top: 0px;
+}
+
+.InspirationCollectionImages :nth-child(3) {
+    width: 355px;
+    height: 434px;
+    background-image: url(images/Collection3.png);
+    margin-top: 38px;
+}
+
+.LearnMore {
+    width: 1076px;
+    height: 754px;
+    background-color: #F2F5FF;
+    display: flex;
+    padding: 60px 203px 60px 161px;
+    justify-content: space-between;
+}
+
+.LearnMoreText {
+    margin-top: 235px;
+    display: flex;
+    flex-direction: column;
+    width: 514px;
+    height: 280px;
+    justify-content: space-between;
+}
+
+.LearnMoreTitleText {
+    font-weight: 700;
+    font-size: 32px;
+}
+
+.LearnMoreDescriptionText {
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 39px;
+    color: #666666;
+}
+
+.LearnMorePhoto {
+    width: 500px;
+    height: 754px;
+    background-image: url(images/LearnMorePhoto.png);
+    z-index: 2;
+}
+
+.LearnMoreGreenCircle {
+    background-color: #09513B;
+    position: absolute;
+    width: 373px;
+    height: 373px;
+    border-radius: 50%;
+    margin-left: 772px;
+    margin-top: 189px;
+    z-index: 1;
+}
+
+.Range {
+    height: 798px;
+    display: flex;
+    flex-direction: column;
+}
+
+.RangeTitle {
+    font-weight: 700;
+    font-size: 32px;
+    text-align: center;
+    margin-top: 60px;
+}
+
+.RangeDescription {
+    font-weight: 400;
+    font-size: 20px;
+    text-align: center;
+    color: #666666;
+    margin-top: 20px;
+}
+
+.RangePhotoBox {
+    width: 1183px;
+    height: 539px;
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-between;
+    margin-left: 128px;
+}
+
+.RangeImagesBox {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.RangeImages {
+    width: 381px;
+    height: 480px;
+}
+
+.RangeImagesName1 {
+    background-image: url(images/RangeImage1.png);
+}
+
+.RangeImagesName2 {
+    background-image: url(images/RangeImage2.png);
+}
+
+.RangeImagesName3 {
+    background-image: url(images/RangeImage3.png);
+}
+
+.RangeImagesText {
+    text-align: center;
+    font-size: 24px;
+}
+
+hr {
+    background-color: #D7D6D6;
+    margin: 0;
+    border: 0;
+    height: 1px;
+}
+
+#HowItWork {
+    height: 964px;
+}
+
+.HowItWorkImages {
+    width: 381px;
+    height: 445px;
+}
+
+.HowItWorkImagesName1 {
+    background-image: url(images/HowItWorksImage1.png);
+}
+
+.HowItWorkImagesName2 {
+    background-image: url(images/HowItWorksImage2.png);
+}
+
+.HowItWorkImagesName3 {
+    background-image: url(images/HowItWorksImage3.png);
+}
+
+.HowItWorkDescription {
+    text-align: center;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 28px;
+    color: #666666;
+}
+
+.MailingList {
+    background-color: #F2F5FF;
+    height: 363px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.MailingListTitle {
+    margin-top: 60px;
+    font-weight: 700;
+    font-size: 32px;
+}
+
+.MailingListDescritpion {
+    margin-top: 10px;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 39px;
+}
+
+#SendMailForm {
+    margin-top: 50px;
+}
+
+#SendMailForm :nth-child(1) {
+    width: 333px;
+    height: 70px;
+    font-weight: 400;
+    font-size: 16px;
+    color: #011C42;
+    border-color: #054C73;
+    border-radius: 3px;
+    border-width: 1px;
+}
+
+#SendMailForm :nth-child(2) {
+    width: 153px;
+    height: 70px;
+    background-color: #054C73;
+    color: #FFFFFF;
+    font-weight: 700;
+    font-size: 16px;
+    border-radius: 3px;
+    border-color: #011C42;
+    border-width: 1px;
+}
+
+#SendMailForm :nth-child(2):hover {
+    cursor: pointer;
+}
+
+footer {
+    height: 386px;
+    background-color: #03344F;
+    display: flex;
+    color: #FFFFFF;
+    font-weight: 700;
+    font-size: 24px;
+}
+
+.FooterTextBox {
+    display: flex;
+    flex-direction: column;
+    margin-left: 120px;
+}
+
+.FooterTextBoxTitle {
+    margin-top: 49px;
+}
+
+.FooterTextBoxDescription {
+    font-weight: 400;
+    font-size: 16px;
+    margin-top: 34px;
+}
+
+.FooterTextBoxLink {
+    margin-top: 21px;
+}
+
+.InstagramShopBox {
+    width: 763px;
+    height: 237px;
+    margin-left: 23px;
+    margin-top: 60px;
+}
+
+#InstagramShopImages {
+    display: flex;
+    margin-top: 23px;
+    justify-content: space-between;
+}
+
+.InstagramShopImagesDefault {
+    width: 175px;
+    height: 185px;
+}
+
+#InstagramShopImages :nth-child(1) {
+    background-image: url(images/InstagramShop1.jpg);
+}
+
+#InstagramShopImages :nth-child(2) {
+    background-image: url(images/InstagramShop2.jpg);
+}
+
+#InstagramShopImages :nth-child(3) {
+    background-image: url(images/InstagramShop3.jpg);
+}
+
+#InstagramShopImages :nth-child(4) {
+    background-image: url(images/InstagramShop4.jpg);
+}
